@@ -1,0 +1,17 @@
+{
+  "protocol_version": "0.1",
+  "id": "demo-hello-verify",
+  "stop_on_error": true,
+  "steps": [
+    {
+      "type": "write_file",
+      "path": "output/hello_chatbridge.py",
+      "content": "import platform\nprint(f'Hello from ChatBridge on Python {platform.python_version()}!')\n"
+    },
+    {
+      "type": "run",
+      "command": "python output/hello_chatbridge.py",
+      "timeout_seconds": 15
+    }
+  ]
+}

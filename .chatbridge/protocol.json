@@ -1,0 +1,51 @@
+{
+  "protocol_version": "0.1",
+  "envelope": {
+    "required": ["protocol_version", "id", "steps"],
+    "optional": {
+      "stop_on_error": true,
+      "summary": ""
+    }
+  },
+  "limits": {
+    "read_file_max_bytes": 204800,
+    "run_default_timeout_seconds": 60,
+    "run_max_timeout_seconds": 600,
+    "stdout_max_chars": 24000,
+    "stderr_max_chars": 24000
+  },
+  "sensitive_patterns": [
+    ".env",
+    ".env.*",
+    "*.pem",
+    "*.key",
+    "*.p12",
+    "*.pfx",
+    "id_rsa*",
+    "id_ed25519*",
+    "*credentials*",
+    "*secret*",
+    "env_config.yaml"
+  ],
+  "actions": {
+    "read_file": {
+      "description": "Read a UTF-8 text file inside the workspace (up to 200 KB by default).",
+      "required": ["path"],
+      "optional": {
+        "max_bytes": 204800
+      }
+    },
+    "write_file": {
+      "description": "Create or update a UTF-8 text file inside the workspace (creates automatic backup before modifying existing files).",
+      "required": ["path", "content"],
+      "optional": {}
+    },
+    "run": {
+      "description": "Execute an approved shell command inside the workspace with current user permissions.",
+      "required": ["command"],
+      "optional": {
+        "timeout_seconds": 60
+      }
+    }
+  }
+}

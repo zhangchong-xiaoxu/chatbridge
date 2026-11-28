@@ -1,0 +1,29 @@
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Runtime history & backups inside .chatbridge/
+.chatbridge/history/*
+!.chatbridge/history/.gitkeep
+.chatbridge/backups/
+.chatbridge/pending_previews.json
+
+# Scratch / demo outputs
+output/
+tmp/
+*.tmp
+*.bak
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

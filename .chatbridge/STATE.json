@@ -1,0 +1,18 @@
+{
+  "version": "0.1.0",
+  "protocol_version": "0.1",
+  "python_min": "3.9",
+  "node_required": false,
+  "git_required": false,
+  "pip_required": false,
+  "llm_api_required": false,
+  "validated_scenarios": [
+    "preview_reject_zero_side_effects",
+    "preview_approve_hash_lock",
+    "workspace_boundary_enforcement",
+    "sensitive_file_policy",
+    "file_backup_and_rollback",
+    "dynamic_ai_setup_and_developer_handoff",
+    "localhost_browser_ui"
+  ]
+}
